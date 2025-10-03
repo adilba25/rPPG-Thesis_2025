@@ -1,3 +1,27 @@
-rppg_env
+# Python virtual environment
+rppg_env/
+venv/
+env/
+
+# Python cache files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+
+# Generated files
+*.png
+*.npy
+*.log
+
+# Keep track of specific image files that are part of your thesis
+!figures/*.png
+!figures/*.gif
